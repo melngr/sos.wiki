@@ -1,6 +1,6 @@
 **Welcome to the sos wiki! We will update this page as the game is developed.**
 
-Sequentially, the player's game experience should be entertaining but also show useful concepts about the software lifecycle and teach terms in a way that beginners can also learn.
+The player's game experience should be entertaining but also show useful concepts about the software lifecycle and teach terms in a way that beginners can also learn.
 
 The game will start with some text form of menu which the player can start a game, adjust some settings (maybe difficulty?), and also quit the program. Starting the game will launch the player into the dungeon world that is software development.
 
